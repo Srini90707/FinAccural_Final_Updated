@@ -85,6 +85,11 @@ module.exports = (sequelize) => {
                 allowNull: true
             },
 
+            trial_ends_at: {
+                type: DataTypes.DATE,
+                allowNull: true
+            },
+
             access_token: {
                 type: DataTypes.TEXT,
                 allowNull: true
